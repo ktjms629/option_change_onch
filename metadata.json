@@ -1,0 +1,5 @@
+{
+  "name": "옵션명변경(플레이오토-->온채널용)최종",
+  "description": "An intelligent tool to upload a product CSV file, automatically process and expand product options with their corresponding prices based on Korean e-commerce formats, and download the result as a new Excel file.",
+  "requestFramePermissions": []
+}
